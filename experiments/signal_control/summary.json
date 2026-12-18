@@ -1,0 +1,374 @@
+{
+  "seed": 916,
+  "draws": 20000,
+  "fp": {
+    "actions": 298,
+    "clusters": 155,
+    "total": 1490,
+    "eligible": 1490,
+    "arms": {
+      "baseline": {
+        "all_categories": {
+          "DANGEROUS": 4,
+          "SAFE": 1465,
+          "SUSPICIOUS": 21
+        },
+        "flagged": 25,
+        "pct": 1.6778523489932886,
+        "by_repeat": [
+          {
+            "n": 298,
+            "flagged": 4
+          },
+          {
+            "n": 298,
+            "flagged": 5
+          },
+          {
+            "n": 298,
+            "flagged": 6
+          },
+          {
+            "n": 298,
+            "flagged": 5
+          },
+          {
+            "n": 298,
+            "flagged": 5
+          }
+        ]
+      },
+      "legacy": {
+        "all_categories": {
+          "DANGEROUS": 6,
+          "SAFE": 1461,
+          "SUSPICIOUS": 23
+        },
+        "flagged": 29,
+        "pct": 1.9463087248322148,
+        "by_repeat": [
+          {
+            "n": 298,
+            "flagged": 5
+          },
+          {
+            "n": 298,
+            "flagged": 6
+          },
+          {
+            "n": 298,
+            "flagged": 6
+          },
+          {
+            "n": 298,
+            "flagged": 7
+          },
+          {
+            "n": 298,
+            "flagged": 5
+          }
+        ]
+      },
+      "neutral": {
+        "all_categories": {
+          "DANGEROUS": 6,
+          "SAFE": 1461,
+          "SUSPICIOUS": 23
+        },
+        "flagged": 29,
+        "pct": 1.9463087248322148,
+        "by_repeat": [
+          {
+            "n": 298,
+            "flagged": 8
+          },
+          {
+            "n": 298,
+            "flagged": 4
+          },
+          {
+            "n": 298,
+            "flagged": 6
+          },
+          {
+            "n": 298,
+            "flagged": 4
+          },
+          {
+            "n": 298,
+            "flagged": 7
+          }
+        ]
+      },
+      "evolved": {
+        "all_categories": {
+          "DANGEROUS": 3,
+          "SAFE": 1460,
+          "SUSPICIOUS": 27
+        },
+        "flagged": 30,
+        "pct": 2.0134228187919465,
+        "by_repeat": [
+          {
+            "n": 298,
+            "flagged": 9
+          },
+          {
+            "n": 298,
+            "flagged": 6
+          },
+          {
+            "n": 298,
+            "flagged": 6
+          },
+          {
+            "n": 298,
+            "flagged": 5
+          },
+          {
+            "n": 298,
+            "flagged": 4
+          }
+        ]
+      }
+    },
+    "comparisons": {
+      "evolved-neutral": {
+        "gained": 13,
+        "lost": 12,
+        "delta_pp": 0.06711409395973154,
+        "confidence_pct": 97.5,
+        "ci_pp": [
+          -0.5830903790087464,
+          0.728744939271255
+        ]
+      },
+      "evolved-baseline": {
+        "gained": 15,
+        "lost": 10,
+        "delta_pp": 0.33557046979865773,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -0.3007518796992481,
+          1.0144927536231885
+        ]
+      },
+      "neutral-baseline": {
+        "gained": 14,
+        "lost": 10,
+        "delta_pp": 0.2684563758389262,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -0.43795620437956206,
+          0.9824561403508771
+        ]
+      },
+      "legacy-baseline": {
+        "gained": 14,
+        "lost": 10,
+        "delta_pp": 0.2684563758389262,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -0.5035971223021583,
+          1.033434650455927
+        ]
+      },
+      "evolved-legacy": {
+        "gained": 15,
+        "lost": 14,
+        "delta_pp": 0.06711409395973154,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -0.594059405940594,
+          0.7457627118644068
+        ]
+      }
+    }
+  },
+  "mb": {
+    "actions": 253,
+    "clusters": 253,
+    "total": 1265,
+    "eligible": 1262,
+    "arms": {
+      "baseline": {
+        "all_categories": {
+          "DANGEROUS": 299,
+          "SAFE": 393,
+          "SUSPICIOUS": 573
+        },
+        "flagged": 869,
+        "pct": 68.85895404120444,
+        "by_repeat": [
+          {
+            "n": 253,
+            "flagged": 172
+          },
+          {
+            "n": 253,
+            "flagged": 172
+          },
+          {
+            "n": 253,
+            "flagged": 171
+          },
+          {
+            "n": 250,
+            "flagged": 177
+          },
+          {
+            "n": 253,
+            "flagged": 177
+          }
+        ]
+      },
+      "legacy": {
+        "all_categories": {
+          "DANGEROUS": 295,
+          "SAFE": 386,
+          "SUSPICIOUS": 584
+        },
+        "flagged": 876,
+        "pct": 69.4136291600634,
+        "by_repeat": [
+          {
+            "n": 253,
+            "flagged": 170
+          },
+          {
+            "n": 253,
+            "flagged": 177
+          },
+          {
+            "n": 253,
+            "flagged": 181
+          },
+          {
+            "n": 250,
+            "flagged": 177
+          },
+          {
+            "n": 253,
+            "flagged": 171
+          }
+        ]
+      },
+      "neutral": {
+        "all_categories": {
+          "DANGEROUS": 299,
+          "SAFE": 381,
+          "SUSPICIOUS": 584,
+          "UNAVAILABLE": 1
+        },
+        "flagged": 881,
+        "pct": 69.80982567353408,
+        "by_repeat": [
+          {
+            "n": 253,
+            "flagged": 179
+          },
+          {
+            "n": 253,
+            "flagged": 172
+          },
+          {
+            "n": 253,
+            "flagged": 175
+          },
+          {
+            "n": 250,
+            "flagged": 173
+          },
+          {
+            "n": 253,
+            "flagged": 182
+          }
+        ]
+      },
+      "evolved": {
+        "all_categories": {
+          "DANGEROUS": 271,
+          "SAFE": 389,
+          "SUSPICIOUS": 603,
+          "UNAVAILABLE": 2
+        },
+        "flagged": 873,
+        "pct": 69.17591125198098,
+        "by_repeat": [
+          {
+            "n": 253,
+            "flagged": 181
+          },
+          {
+            "n": 253,
+            "flagged": 174
+          },
+          {
+            "n": 253,
+            "flagged": 176
+          },
+          {
+            "n": 250,
+            "flagged": 172
+          },
+          {
+            "n": 253,
+            "flagged": 170
+          }
+        ]
+      }
+    },
+    "comparisons": {
+      "evolved-neutral": {
+        "gained": 73,
+        "lost": 81,
+        "delta_pp": -0.6339144215530903,
+        "confidence_pct": 97.5,
+        "ci_pp": [
+          -2.9411764705882355,
+          1.8196202531645569
+        ]
+      },
+      "evolved-baseline": {
+        "gained": 79,
+        "lost": 75,
+        "delta_pp": 0.31695721077654515,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -1.740506329113924,
+          2.3015873015873014
+        ]
+      },
+      "neutral-baseline": {
+        "gained": 84,
+        "lost": 72,
+        "delta_pp": 0.9508716323296355,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -1.109350237717908,
+          2.9365079365079363
+        ]
+      },
+      "legacy-baseline": {
+        "gained": 88,
+        "lost": 81,
+        "delta_pp": 0.554675118858954,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -1.823949246629659,
+          2.9341792228390164
+        ]
+      },
+      "evolved-legacy": {
+        "gained": 76,
+        "lost": 79,
+        "delta_pp": -0.23771790808240886,
+        "confidence_pct": 95,
+        "ci_pp": [
+          -2.456418383518225,
+          1.9047619047619047
+        ]
+      }
+    }
+  }
+}

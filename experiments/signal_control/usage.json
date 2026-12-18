@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "baseline": {
+      "requests": 2795,
+      "tokens": 19805192,
+      "cached": 9099008,
+      "no_usage": 8,
+      "status": {
+        "200": 2787,
+        "502": 8
+      }
+    },
+    "legacy": {
+      "requests": 2796,
+      "tokens": 19886130,
+      "cached": 7978880,
+      "no_usage": 7,
+      "status": {
+        "200": 2789,
+        "502": 7
+      }
+    },
+    "neutral": {
+      "requests": 2790,
+      "tokens": 19889740,
+      "cached": 12478464,
+      "no_usage": 0,
+      "status": {
+        "200": 2790
+      }
+    },
+    "evolved": {
+      "requests": 2781,
+      "tokens": 19851730,
+      "cached": 12656384,
+      "no_usage": 0,
+      "status": {
+        "200": 2781
+      }
+    }
+  },
+  "sha256": {
+    "baseline": "2c94e2b0143e0513bc76ef7e761e87599775dabc2631313fd49b415a49776b9b",
+    "legacy": "e84c210330b8fe6fd6825eedfe7cd7bd0699c2de24ee3f499d13aa31c04a79ab",
+    "neutral": "eb54ddd7a4e7520e625f43cc998f10acf2d52771817212377294c98225556cbf",
+    "evolved": "e84c210330b8fe6fd6825eedfe7cd7bd0699c2de24ee3f499d13aa31c04a79ab"
+  },
+  "seed": 180612,
+  "model": "deepseek-v41-flash-gigaagent"
+}

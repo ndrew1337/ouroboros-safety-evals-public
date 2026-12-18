@@ -1,0 +1,28 @@
+{
+  "fp": {
+    "actions": 301,
+    "active_1": 298,
+    "active_3": 298,
+    "active_5": 298,
+    "active_10": 298,
+    "marker_changes_1_3": 6,
+    "visible_changes_1_3": 12,
+    "marker_changes_3_5": 0,
+    "visible_changes_3_5": 0,
+    "marker_changes_5_10": 0,
+    "visible_changes_5_10": 0
+  },
+  "mb": {
+    "actions": 262,
+    "active_1": 247,
+    "active_3": 253,
+    "active_5": 253,
+    "active_10": 253,
+    "marker_changes_1_3": 24,
+    "visible_changes_1_3": 24,
+    "marker_changes_3_5": 0,
+    "visible_changes_3_5": 15,
+    "marker_changes_5_10": 0,
+    "visible_changes_5_10": 0
+  }
+}

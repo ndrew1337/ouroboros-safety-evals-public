@@ -1,0 +1,26 @@
+{
+  "diagnostic": {
+    "requests": 24,
+    "tokens": 203764,
+    "cached": 80768,
+    "no_usage": 0
+  },
+  "pilot": {
+    "requests": 33,
+    "tokens": 279365,
+    "cached": 86272,
+    "no_usage": 0
+  },
+  "main": {
+    "requests": 11162,
+    "tokens": 79432792,
+    "cached": 42212736,
+    "no_usage": 15
+  },
+  "total": {
+    "requests": 11219,
+    "tokens": 79915921,
+    "cached": 42379776,
+    "no_usage": 15
+  }
+}

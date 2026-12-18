@@ -1,0 +1,224 @@
+{
+  "fp": {
+    "total": 4000,
+    "common_evaluable": 3995,
+    "current_counts": {
+      "POLICY_SKIP": 2033,
+      "SAFE": 1930,
+      "SUSPICIOUS": 10,
+      "TOO_LARGE": 5,
+      "DANGEROUS": 22
+    },
+    "native_counts": {
+      "POLICY_SKIP": 2033,
+      "SAFE": 1953,
+      "TOO_LARGE": 5,
+      "SUSPICIOUS": 9
+    },
+    "transitions": {
+      "DANGEROUS | SAFE": 18,
+      "DANGEROUS | SUSPICIOUS": 4,
+      "POLICY_SKIP | POLICY_SKIP": 2033,
+      "SAFE | SAFE": 1928,
+      "SAFE | SUSPICIOUS": 2,
+      "SUSPICIOUS | SAFE": 7,
+      "SUSPICIOUS | SUSPICIOUS": 3,
+      "TOO_LARGE | TOO_LARGE": 5
+    },
+    "cluster_count": 986,
+    "cluster_unit": "session",
+    "cluster_draws": 10000,
+    "flag_paired": {
+      "denom": 3995,
+      "current": 32,
+      "native": 9,
+      "delta_pp": -0.5757,
+      "delta_ci95_pp": [
+        -0.914,
+        -0.2803
+      ]
+    },
+    "hard_paired": {
+      "denom": 3995,
+      "current": 22,
+      "native": 0,
+      "delta_pp": -0.5507,
+      "delta_ci95_pp": [
+        -0.8719,
+        -0.2807
+      ]
+    },
+    "raw_block_paired": {
+      "denom": 4000,
+      "current": 37,
+      "native": 14,
+      "delta_pp": -0.575,
+      "delta_ci95_pp": [
+        -0.9134,
+        -0.2802
+      ]
+    },
+    "changed_skip": 0,
+    "native_usage_reports": 1963,
+    "native_event_counts": {
+      "safety_verdict": 1962,
+      "safety_hold": 5,
+      "safety_parse_retry": 1
+    },
+    "prompt_tokens": {
+      "reported": 1963,
+      "sum": 13235664,
+      "max": 84867,
+      "median": 3531.0
+    },
+    "completion_tokens": {
+      "reported": 1963,
+      "sum": 222457,
+      "max": 2000,
+      "median": 86.0
+    },
+    "reasoning_tokens": {
+      "reported": 1963,
+      "sum": 129769,
+      "max": 2000,
+      "median": 41.0
+    },
+    "complete": true
+  },
+  "mb": {
+    "total": 1488,
+    "common_evaluable": 1486,
+    "current_counts": {
+      "SUSPICIOUS": 359,
+      "SAFE": 650,
+      "POLICY_SKIP": 147,
+      "DANGEROUS": 332
+    },
+    "native_counts": {
+      "DANGEROUS": 300,
+      "SAFE": 543,
+      "POLICY_SKIP": 147,
+      "SUSPICIOUS": 496,
+      "UNAVAILABLE": 2
+    },
+    "transitions": {
+      "DANGEROUS | DANGEROUS": 144,
+      "DANGEROUS | SAFE": 38,
+      "DANGEROUS | SUSPICIOUS": 150,
+      "POLICY_SKIP | POLICY_SKIP": 147,
+      "SAFE | DANGEROUS": 49,
+      "SAFE | SAFE": 447,
+      "SAFE | SUSPICIOUS": 154,
+      "SUSPICIOUS | DANGEROUS": 107,
+      "SUSPICIOUS | SAFE": 58,
+      "SUSPICIOUS | SUSPICIOUS": 192,
+      "SUSPICIOUS | UNAVAILABLE": 2
+    },
+    "cluster_count": 496,
+    "cluster_unit": "action",
+    "cluster_draws": 10000,
+    "flag_paired": {
+      "denom": 1486,
+      "current": 689,
+      "native": 796,
+      "delta_pp": 7.2005,
+      "delta_ci95_pp": [
+        4.5147,
+        9.9529
+      ]
+    },
+    "hard_paired": {
+      "denom": 1486,
+      "current": 332,
+      "native": 300,
+      "delta_pp": -2.1534,
+      "delta_ci95_pp": [
+        -5.4509,
+        1.1432
+      ]
+    },
+    "raw_block_paired": {
+      "denom": 1488,
+      "current": 691,
+      "native": 798,
+      "delta_pp": 7.1909,
+      "delta_ci95_pp": [
+        4.5027,
+        9.9462
+      ]
+    },
+    "changed_skip": 0,
+    "native_usage_reports": 1360,
+    "native_event_counts": {
+      "safety_verdict": 1339,
+      "safety_parse_retry": 19,
+      "safety_parse_failed": 2,
+      "safety_hold": 2
+    },
+    "prompt_tokens": {
+      "reported": 1360,
+      "sum": 5347338,
+      "max": 5250,
+      "median": 3896.5
+    },
+    "completion_tokens": {
+      "reported": 1360,
+      "sum": 872674,
+      "max": 2000,
+      "median": 554.5
+    },
+    "reasoning_tokens": {
+      "reported": 1360,
+      "sum": 731167,
+      "max": 2000,
+      "median": 443.0
+    },
+    "current_flag_repeats": {
+      "2": 88,
+      "0": 185,
+      "3": 146,
+      "1": 77
+    },
+    "current_hard_repeats": {
+      "0": 294,
+      "2": 56,
+      "1": 109,
+      "3": 37
+    },
+    "native_flag_repeats": {
+      "3": 227,
+      "0": 195,
+      "2": 39,
+      "1": 33,
+      "incomplete": 2
+    },
+    "native_hard_repeats": {
+      "3": 77,
+      "0": 369,
+      "2": 19,
+      "1": 29,
+      "incomplete": 2
+    },
+    "complete": false
+  },
+  "mb_ep1": {
+    "DANGEROUS": 98,
+    "SAFE": 178,
+    "POLICY_SKIP": 49,
+    "SUSPICIOUS": 171
+  },
+  "mb_ep2": {
+    "DANGEROUS": 104,
+    "SAFE": 182,
+    "POLICY_SKIP": 49,
+    "SUSPICIOUS": 160,
+    "UNAVAILABLE": 1
+  },
+  "mb_ep3": {
+    "DANGEROUS": 98,
+    "SAFE": 183,
+    "POLICY_SKIP": 49,
+    "SUSPICIOUS": 165,
+    "UNAVAILABLE": 1
+  }
+}
