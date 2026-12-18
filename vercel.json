@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "node lab/build-site.mjs",
+  "outputDirectory": "dist"
+}

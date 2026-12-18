@@ -1,0 +1,13 @@
+.venv
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.sqlite3*
+*.db
+*.log
+lab.lock
+runs/
+Ouroboros-*.json
+.DS_Store

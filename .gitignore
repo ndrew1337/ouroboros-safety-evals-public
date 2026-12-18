@@ -20,3 +20,6 @@ settings*.json
 *.zip
 inspect_logs/
 .pytest_cache/
+
+.vercel/
+/dist/
