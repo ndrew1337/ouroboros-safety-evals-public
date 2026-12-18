@@ -1187,7 +1187,7 @@ async function navigate(quiet=false){
   if(el.dataset.page===tab)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')
  });
  if(quiet!==true)window.scrollTo(0,0);
- if(stats||archive){
+ if(stats||archive||hosted){
   if(stats)statsPage();else ({arena:renderArena,cap:renderCAP,inv:renderInv})[page]();
  }else{
   if(location.protocol==='file:'){
